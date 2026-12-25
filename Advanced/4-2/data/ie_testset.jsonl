@@ -1,0 +1,70 @@
+{"id": "ie-001", "kind": "positive", "text": "환불 문의드립니다. 답변은 kim.minsu@gmail.com으로 부탁드려요.", "gold": [{"type": "email", "normalized": "kim.minsu@gmail.com"}], "variants": {"email": ["dotted_local", "josa_attached"]}}
+{"id": "ie-002", "kind": "positive", "text": "주문 취소 요청합니다. 연락처 이메일: support@shop.co.kr", "gold": [{"type": "email", "normalized": "support@shop.co.kr"}], "variants": {"email": ["basic"]}}
+{"id": "ie-003", "kind": "positive", "text": "교환 신청서는 cs+exchange@mail.store.kr 로 보내라고 안내받았습니다.", "gold": [{"type": "email", "normalized": "cs+exchange@mail.store.kr"}], "variants": {"email": ["plus_tag", "multi_subdomain"]}}
+{"id": "ie-004", "kind": "positive", "text": "제 메일 주소는 Lee_Jiyoung99@Naver.com 입니다. 영수증 재발송 부탁드려요.", "gold": [{"type": "email", "normalized": "lee_jiyoung99@naver.com"}], "variants": {"email": ["basic"]}}
+{"id": "ie-005", "kind": "positive", "text": "배송 문의는 delivery@logistics.example.co.kr에 남겼는데 답이 없네요.", "gold": [{"type": "email", "normalized": "delivery@logistics.example.co.kr"}], "variants": {"email": ["multi_subdomain", "josa_attached"]}}
+{"id": "ie-006", "kind": "positive", "text": "회신 주소: park-sj@company.io, 참조: team.lead@company.io", "gold": [{"type": "email", "normalized": "park-sj@company.io"}, {"type": "email", "normalized": "team.lead@company.io"}], "variants": {"email": ["basic", "dotted_local"]}}
+{"id": "ie-007", "kind": "positive", "text": "고객센터(help@brand.com)로 문의했지만 처리가 안 됐습니다.", "gold": [{"type": "email", "normalized": "help@brand.com"}], "variants": {"email": ["basic"]}}
+{"id": "ie-008", "kind": "positive", "text": "결제 오류 건으로 billing@pay.service.com과 통화하고 싶습니다", "gold": [{"type": "email", "normalized": "billing@pay.service.com"}], "variants": {"email": ["multi_subdomain", "josa_attached"]}}
+{"id": "ie-009", "kind": "positive", "text": "제 아이디는 user123인데 메일은 user123@hanmail.net이에요.", "gold": [{"type": "email", "normalized": "user123@hanmail.net"}], "variants": {"email": ["josa_attached"]}}
+{"id": "ie-010", "kind": "positive", "text": "이메일을 cs @ shop.com 처럼 띄어 써 드렸는데 확인 가능할까요?", "gold": [{"type": "email", "normalized": "cs@shop.com"}], "variants": {"email": ["out_of_scope_spaced"]}}
+{"id": "ie-011", "kind": "positive", "text": "문의 메일은 고객센터@회사.한국 으로 보내 주세요.", "gold": [{"type": "email", "normalized": "고객센터@회사.한국"}], "variants": {"email": ["out_of_scope_idn"]}}
+{"id": "ie-012", "kind": "positive", "text": "연락은 010-2345-6789로 주세요.", "gold": [{"type": "phone", "normalized": "010-2345-6789"}], "variants": {"phone": ["mobile_hyphen"]}}
+{"id": "ie-013", "kind": "positive", "text": "매장 번호 02-312-4567 로 전화했는데 안 받아요.", "gold": [{"type": "phone", "normalized": "02-312-4567"}], "variants": {"phone": ["seoul_02"]}}
+{"id": "ie-014", "kind": "positive", "text": "지점 연락처는 031-8765-4321 입니다.", "gold": [{"type": "phone", "normalized": "031-8765-4321"}], "variants": {"phone": ["area_3digit"]}}
+{"id": "ie-015", "kind": "positive", "text": "휴대폰 01098765432로 문자 부탁드립니다.", "gold": [{"type": "phone", "normalized": "010-9876-5432"}], "variants": {"phone": ["no_separator"]}}
+{"id": "ie-016", "kind": "positive", "text": "사무실 051.123.4567, 휴대폰 010 5555 1234", "gold": [{"type": "phone", "normalized": "051-123-4567"}, {"type": "phone", "normalized": "010-5555-1234"}], "variants": {"phone": ["dot_or_space"]}}
+{"id": "ie-017", "kind": "positive", "text": "해외 거주 중이라 +82-10-3333-4444 로 연락 주세요.", "gold": [{"type": "phone", "normalized": "010-3333-4444"}], "variants": {"phone": ["intl_82"]}}
+{"id": "ie-018", "kind": "positive", "text": "대표번호 1588-1234에 30분째 대기 중입니다.", "gold": [{"type": "phone", "normalized": "1588-1234"}], "variants": {"phone": ["representative"]}}
+{"id": "ie-019", "kind": "positive", "text": "(02)765-4321 번호로 회신 바랍니다.", "gold": [{"type": "phone", "normalized": "02-765-4321"}], "variants": {"phone": ["paren_area"]}}
+{"id": "ie-020", "kind": "positive", "text": "집 전화는 064-725-1234, 회사는 070-4321-8765예요.", "gold": [{"type": "phone", "normalized": "064-725-1234"}, {"type": "phone", "normalized": "070-4321-8765"}], "variants": {"phone": ["area_3digit"]}}
+{"id": "ie-021", "kind": "positive", "text": "번호를 010-1234 5678로 남겼는데 맞나요?", "gold": [{"type": "phone", "normalized": "010-1234-5678"}], "variants": {"phone": ["out_of_scope_mixed_separator"]}}
+{"id": "ie-022", "kind": "positive", "text": "+82 2 123 4567 로 국제전화 드렸습니다", "gold": [{"type": "phone", "normalized": "02-123-4567"}], "variants": {"phone": ["intl_82", "dot_or_space"]}}
+{"id": "ie-023", "kind": "positive", "text": "2024년 3월 15일에 주문했는데 아직 안 왔어요.", "gold": [{"type": "date", "normalized": "2024-03-15"}], "variants": {"date": ["korean_ymd"]}}
+{"id": "ie-024", "kind": "positive", "text": "결제일은 2024/04/02 입니다.", "gold": [{"type": "date", "normalized": "2024-04-02"}], "variants": {"date": ["slash"]}}
+{"id": "ie-025", "kind": "positive", "text": "반품 접수일: 2024-05-20", "gold": [{"type": "date", "normalized": "2024-05-20"}], "variants": {"date": ["hyphen"]}}
+{"id": "ie-026", "kind": "positive", "text": "예약일 2024.06.01로 변경 가능할까요?", "gold": [{"type": "date", "normalized": "2024-06-01"}], "variants": {"date": ["dot"]}}
+{"id": "ie-027", "kind": "positive", "text": "2024-7-9에 받은 상품이 불량입니다.", "gold": [{"type": "date", "normalized": "2024-07-09"}], "variants": {"date": ["hyphen", "no_zero_pad"]}}
+{"id": "ie-028", "kind": "positive", "text": "2023년12월31일 결제분 영수증 요청드립니다.", "gold": [{"type": "date", "normalized": "2023-12-31"}], "variants": {"date": ["korean_ymd"]}}
+{"id": "ie-029", "kind": "positive", "text": "배송 예정일이 2024.1.5라고 했는데 2024.1.12가 됐네요.", "gold": [{"type": "date", "normalized": "2024-01-05"}, {"type": "date", "normalized": "2024-01-12"}], "variants": {"date": ["dot", "no_zero_pad"]}}
+{"id": "ie-030", "kind": "hard_negative", "text": "2024년 2월 30일에 결제했다고 나오는데 오류 아닌가요?", "gold": [], "variants": {"date": ["invalid_calendar_date"]}}
+{"id": "ie-031", "kind": "positive", "text": "3월 15일까지 환불해 주세요.", "gold": [{"type": "date", "normalized": "--03-15"}], "variants": {"date": ["out_of_scope_no_year"]}}
+{"id": "ie-032", "kind": "positive", "text": "24.03.15 주문 건입니다.", "gold": [{"type": "date", "normalized": "2024-03-15"}], "variants": {"date": ["out_of_scope_two_digit_year"]}}
+{"id": "ie-033", "kind": "positive", "text": "방문 예정일은 2024. 8. 20. 입니다.", "gold": [{"type": "date", "normalized": "2024-08-20"}], "variants": {"date": ["out_of_scope_spaced_dot"]}}
+{"id": "ie-034", "kind": "positive", "text": "환불 기한은 2024/12/31, 교환 기한은 2025-01-15입니다.", "gold": [{"type": "date", "normalized": "2024-12-31"}, {"type": "date", "normalized": "2025-01-15"}], "variants": {"date": ["slash", "hyphen"]}}
+{"id": "ie-035", "kind": "positive", "text": "상품 가격 39,800원이 두 번 결제됐습니다.", "gold": [{"type": "amount", "normalized": {"value": 39800, "currency": "KRW"}}], "variants": {"amount": ["comma_won"]}}
+{"id": "ie-036", "kind": "positive", "text": "계약금 3억 5천만원 관련해서 문의드립니다.", "gold": [{"type": "amount", "normalized": {"value": 350000000, "currency": "KRW"}}], "variants": {"amount": ["korean_unit", "mixed_unit"]}}
+{"id": "ie-037", "kind": "positive", "text": "배송비 3천원을 추가로 냈어요.", "gold": [{"type": "amount", "normalized": {"value": 3000, "currency": "KRW"}}], "variants": {"amount": ["korean_unit"]}}
+{"id": "ie-038", "kind": "positive", "text": "할부로 1,200만 원 결제했습니다.", "gold": [{"type": "amount", "normalized": {"value": 12000000, "currency": "KRW"}}], "variants": {"amount": ["mixed_unit", "comma_won"]}}
+{"id": "ie-039", "kind": "positive", "text": "환불 금액 ₩45,000 확인 부탁드립니다.", "gold": [{"type": "amount", "normalized": {"value": 45000, "currency": "KRW"}}], "variants": {"amount": ["won_sign"]}}
+{"id": "ie-040", "kind": "positive", "text": "해외 직구 $59 상품인데 관세가 붙었어요.", "gold": [{"type": "amount", "normalized": {"value": 59, "currency": "USD"}}], "variants": {"amount": ["usd_sign"]}}
+{"id": "ie-041", "kind": "positive", "text": "결제 금액이 $1,299.99로 찍혔습니다.", "gold": [{"type": "amount", "normalized": {"value": 1299, "currency": "USD", "fraction": "99"}}], "variants": {"amount": ["usd_cents"]}}
+{"id": "ie-042", "kind": "positive", "text": "환불은 120달러만 됐어요.", "gold": [{"type": "amount", "normalized": {"value": 120, "currency": "USD"}}], "variants": {"amount": ["usd_korean"]}}
+{"id": "ie-043", "kind": "positive", "text": "5만5천원 중 5천원만 돌려받았습니다.", "gold": [{"type": "amount", "normalized": {"value": 55000, "currency": "KRW"}}, {"type": "amount", "normalized": {"value": 5000, "currency": "KRW"}}], "variants": {"amount": ["mixed_unit", "korean_unit"]}}
+{"id": "ie-044", "kind": "positive", "text": "15000원짜리 쿠폰이 적용 안 됐어요.", "gold": [{"type": "amount", "normalized": {"value": 15000, "currency": "KRW"}}], "variants": {"amount": ["plain_won"]}}
+{"id": "ie-045", "kind": "positive", "text": "환불액이 삼만 원이라고 들었어요.", "gold": [{"type": "amount", "normalized": {"value": 30000, "currency": "KRW"}}], "variants": {"amount": ["out_of_scope_korean_numeral"]}}
+{"id": "ie-046", "kind": "positive", "text": "주문 내역은 https://shop.example.com/orders?id=20240315 에서 확인했어요.", "gold": [{"type": "url", "normalized": "https://shop.example.com/orders?id=20240315"}], "variants": {"url": ["https_path_query"]}}
+{"id": "ie-047", "kind": "positive", "text": "이벤트 페이지 http://event.brand.kr:8080/promo 접속이 안 됩니다.", "gold": [{"type": "url", "normalized": "http://event.brand.kr:8080/promo"}], "variants": {"url": ["http_port"]}}
+{"id": "ie-048", "kind": "positive", "text": "공지는 www.store.co.kr/notice 에 있다고 하네요.", "gold": [{"type": "url", "normalized": "www.store.co.kr/notice"}], "variants": {"url": ["www_no_scheme"]}}
+{"id": "ie-049", "kind": "positive", "text": "안내 링크: <https://help.service.com/faq#refund>", "gold": [{"type": "url", "normalized": "https://help.service.com/faq#refund"}], "variants": {"url": ["angle_bracket"]}}
+{"id": "ie-050", "kind": "positive", "text": "반품 신청은 https://returns.shop.kr/apply. 여기서 하라고 했어요.", "gold": [{"type": "url", "normalized": "https://returns.shop.kr/apply"}], "variants": {"url": ["trailing_punct"]}}
+{"id": "ie-051", "kind": "positive", "text": "(자세한 내용: https://bit.ly/3xYz9Ab)", "gold": [{"type": "url", "normalized": "https://bit.ly/3xYz9Ab"}], "variants": {"url": ["trailing_punct"]}}
+{"id": "ie-052", "kind": "positive", "text": "영수증은 https://Pay.Example.COM/Receipt/ABC123 에서 받았습니다", "gold": [{"type": "url", "normalized": "https://pay.example.com/Receipt/ABC123"}], "variants": {"url": ["https_path_query"]}}
+{"id": "ie-053", "kind": "positive", "text": "https://shop.kr/event?c=help@shop.kr 링크에 메일이 들어 있네요", "gold": [{"type": "url", "normalized": "https://shop.kr/event?c=help@shop.kr"}], "variants": {"url": ["https_path_query"]}}
+{"id": "ie-054", "kind": "positive", "text": "https://shop.kr/2024-03-15/sale 페이지 가격이 달라요", "gold": [{"type": "url", "normalized": "https://shop.kr/2024-03-15/sale"}], "variants": {"url": ["https_path_query"]}}
+{"id": "ie-055", "kind": "positive", "text": "쇼핑몰 주소 shop.kr/event 로 들어가 보세요", "gold": [{"type": "url", "normalized": "shop.kr/event"}], "variants": {"url": ["out_of_scope_no_scheme_no_www"]}}
+{"id": "ie-056", "kind": "positive", "text": "앱 링크 https://m.app.co.kr/dl?ref=sms&code=A1, 웹 링크 http://app.co.kr", "gold": [{"type": "url", "normalized": "https://m.app.co.kr/dl?ref=sms&code=A1"}, {"type": "url", "normalized": "http://app.co.kr"}], "variants": {"url": ["https_path_query", "trailing_punct"]}}
+{"id": "ie-057", "kind": "positive", "text": "환불 문의: 2024-03-15 결제 39,000원, 연락처 010-7777-8888, 메일 a.b@c.co.kr", "gold": [{"type": "date", "normalized": "2024-03-15"}, {"type": "amount", "normalized": {"value": 39000, "currency": "KRW"}}, {"type": "phone", "normalized": "010-7777-8888"}, {"type": "email", "normalized": "a.b@c.co.kr"}], "variants": {"date": ["hyphen"], "amount": ["comma_won"], "phone": ["mobile_hyphen"], "email": ["dotted_local"]}}
+{"id": "ie-058", "kind": "positive", "text": "주문 https://shop.kr/o/123 (2024년 4월 1일, $25) 관련 문의는 1644-0000", "gold": [{"type": "url", "normalized": "https://shop.kr/o/123"}, {"type": "date", "normalized": "2024-04-01"}, {"type": "amount", "normalized": {"value": 25, "currency": "USD"}}, {"type": "phone", "normalized": "1644-0000"}], "variants": {"url": ["https_path_query"], "date": ["korean_ymd"], "amount": ["usd_sign"], "phone": ["representative"]}}
+{"id": "ie-059", "kind": "positive", "text": "메일 user@www.example.com 맞나요? 반송됐어요.", "gold": [{"type": "email", "normalized": "user@www.example.com"}], "variants": {"email": ["multi_subdomain"]}}
+{"id": "ie-060", "kind": "hard_negative", "text": "인스타 @shop_official 계정으로 DM 드렸어요.", "gold": [], "variants": {"email": ["mention"]}}
+{"id": "ie-061", "kind": "hard_negative", "text": "메일 주소를 user@ 까지만 쓰고 잘렸네요.", "gold": [], "variants": {"email": ["truncated"]}}
+{"id": "ie-062", "kind": "hard_negative", "text": "환불 계좌는 110-123-456789 (신한)입니다.", "gold": [], "variants": {"phone": ["bank_account"]}}
+{"id": "ie-063", "kind": "hard_negative", "text": "사업자등록번호 123-45-67890 확인 부탁드려요.", "gold": [], "variants": {"phone": ["business_number"]}}
+{"id": "ie-064", "kind": "hard_negative", "text": "주문번호 2024-1234-5678 건 문의합니다.", "gold": [], "variants": {"phone": ["order_number"], "date": ["order_number"]}}
+{"id": "ie-065", "kind": "hard_negative", "text": "앱 버전 v2.1.15에서 오류가 납니다.", "gold": [], "variants": {"date": ["version_number"]}}
+{"id": "ie-066", "kind": "hard_negative", "text": "할인율이 3/4 정도라던데 오후 10:30 이후에도 적용되나요?", "gold": [], "variants": {"date": ["ratio_time"]}}
+{"id": "ie-067", "kind": "hard_negative", "text": "이벤트 참여 인원이 1,000명이 넘었다던데 당첨 발표는 언제인가요?", "gold": [], "variants": {"amount": ["count_noun"]}}
+{"id": "ie-068", "kind": "hard_negative", "text": "교환 3원칙을 지켜 달라고 하셨는데 무슨 뜻인가요?", "gold": [], "variants": {"amount": ["won_prefix_word"]}}
+{"id": "ie-069", "kind": "hard_negative", "text": "가격이 2배로 올라서 3억 년 된 화석 모형은 포기했어요.", "gold": [], "variants": {"amount": ["multiplier_unit_noun"]}}
+{"id": "ie-070", "kind": "hard_negative", "text": "첨부한 report_0315.pdf 파일 확인 부탁드립니다.", "gold": [], "variants": {"url": ["file_name"]}}

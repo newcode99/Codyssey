@@ -1,0 +1,414 @@
+{
+  "ablation": {
+    "A0_lexicon_only": {
+      "n": 1000,
+      "coverage": 0.72,
+      "undecided": 280,
+      "accuracy_strict": 0.554,
+      "macro_f1_strict": 0.6438,
+      "accuracy_covered": 0.7694,
+      "macro_f1_covered": 0.7691,
+      "per_class_strict": {
+        "neg": {
+          "tp": 262,
+          "fp": 71,
+          "fn": 238,
+          "precision": 0.7868,
+          "recall": 0.524,
+          "f1": 0.6291
+        },
+        "pos": {
+          "tp": 292,
+          "fp": 95,
+          "fn": 208,
+          "precision": 0.7545,
+          "recall": 0.584,
+          "f1": 0.6584
+        }
+      },
+      "confusion_strict": {
+        "gold_pos→pos": 292,
+        "gold_pos→neg": 71,
+        "gold_pos→none": 137,
+        "gold_neg→neg": 262,
+        "gold_neg→pos": 95,
+        "gold_neg→none": 143
+      },
+      "mean_abs_score": 1.641,
+      "description": "사전 합산만"
+    },
+    "A1_+negation": {
+      "n": 1000,
+      "coverage": 0.714,
+      "undecided": 286,
+      "accuracy_strict": 0.549,
+      "macro_f1_strict": 0.6398,
+      "accuracy_covered": 0.7689,
+      "macro_f1_covered": 0.7681,
+      "per_class_strict": {
+        "neg": {
+          "tp": 254,
+          "fp": 65,
+          "fn": 246,
+          "precision": 0.7962,
+          "recall": 0.508,
+          "f1": 0.6203
+        },
+        "pos": {
+          "tp": 295,
+          "fp": 100,
+          "fn": 205,
+          "precision": 0.7468,
+          "recall": 0.59,
+          "f1": 0.6592
+        }
+      },
+      "confusion_strict": {
+        "gold_pos→pos": 295,
+        "gold_pos→neg": 65,
+        "gold_pos→none": 140,
+        "gold_neg→neg": 254,
+        "gold_neg→pos": 100,
+        "gold_neg→none": 146
+      },
+      "mean_abs_score": 1.639,
+      "description": "+ 부정어"
+    },
+    "A2_+intensifier": {
+      "n": 1000,
+      "coverage": 0.73,
+      "undecided": 270,
+      "accuracy_strict": 0.562,
+      "macro_f1_strict": 0.6491,
+      "accuracy_covered": 0.7699,
+      "macro_f1_covered": 0.7693,
+      "per_class_strict": {
+        "neg": {
+          "tp": 264,
+          "fp": 73,
+          "fn": 236,
+          "precision": 0.7834,
+          "recall": 0.528,
+          "f1": 0.6308
+        },
+        "pos": {
+          "tp": 298,
+          "fp": 95,
+          "fn": 202,
+          "precision": 0.7583,
+          "recall": 0.596,
+          "f1": 0.6674
+        }
+      },
+      "confusion_strict": {
+        "gold_pos→pos": 298,
+        "gold_pos→neg": 73,
+        "gold_pos→none": 129,
+        "gold_neg→neg": 264,
+        "gold_neg→pos": 95,
+        "gold_neg→none": 141
+      },
+      "mean_abs_score": 1.7435,
+      "description": "+ 강조어"
+    },
+    "A3_+neg+int": {
+      "n": 1000,
+      "coverage": 0.725,
+      "undecided": 275,
+      "accuracy_strict": 0.557,
+      "macro_f1_strict": 0.6448,
+      "accuracy_covered": 0.7683,
+      "macro_f1_covered": 0.7675,
+      "per_class_strict": {
+        "neg": {
+          "tp": 257,
+          "fp": 68,
+          "fn": 243,
+          "precision": 0.7908,
+          "recall": 0.514,
+          "f1": 0.623
+        },
+        "pos": {
+          "tp": 300,
+          "fp": 100,
+          "fn": 200,
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6667
+        }
+      },
+      "confusion_strict": {
+        "gold_pos→pos": 300,
+        "gold_pos→neg": 68,
+        "gold_pos→none": 132,
+        "gold_neg→neg": 257,
+        "gold_neg→pos": 100,
+        "gold_neg→none": 143
+      },
+      "mean_abs_score": 1.7365,
+      "description": "+ 부정어 + 강조어"
+    },
+    "A4_full": {
+      "n": 1000,
+      "coverage": 0.725,
+      "undecided": 275,
+      "accuracy_strict": 0.557,
+      "macro_f1_strict": 0.6448,
+      "accuracy_covered": 0.7683,
+      "macro_f1_covered": 0.7675,
+      "per_class_strict": {
+        "neg": {
+          "tp": 257,
+          "fp": 68,
+          "fn": 243,
+          "precision": 0.7908,
+          "recall": 0.514,
+          "f1": 0.623
+        },
+        "pos": {
+          "tp": 300,
+          "fp": 100,
+          "fn": 200,
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6667
+        }
+      },
+      "confusion_strict": {
+        "gold_pos→pos": 300,
+        "gold_pos→neg": 68,
+        "gold_pos→none": 132,
+        "gold_neg→neg": 257,
+        "gold_neg→pos": 100,
+        "gold_neg→none": 143
+      },
+      "mean_abs_score": 1.7365,
+      "description": "+ 부정어 + 강조어 + 이중부정 (전체)"
+    }
+  },
+  "variants": {
+    "V1_knu_only": {
+      "n": 1000,
+      "coverage": 0.66,
+      "undecided": 340,
+      "accuracy_strict": 0.469,
+      "macro_f1_strict": 0.5651,
+      "accuracy_covered": 0.7106,
+      "macro_f1_covered": 0.7106,
+      "per_class_strict": {
+        "neg": {
+          "tp": 233,
+          "fp": 88,
+          "fn": 267,
+          "precision": 0.7259,
+          "recall": 0.466,
+          "f1": 0.5676
+        },
+        "pos": {
+          "tp": 236,
+          "fp": 103,
+          "fn": 264,
+          "precision": 0.6962,
+          "recall": 0.472,
+          "f1": 0.5626
+        }
+      },
+      "confusion_strict": {
+        "gold_pos→pos": 236,
+        "gold_pos→neg": 88,
+        "gold_pos→none": 176,
+        "gold_neg→neg": 233,
+        "gold_neg→pos": 103,
+        "gold_neg→none": 164
+      },
+      "mean_abs_score": 1.4972,
+      "description": "전체 규칙, 도메인 사전 끔 (KNU만)"
+    },
+    "V2_rule_tokenizer": {
+      "n": 1000,
+      "coverage": 0.529,
+      "undecided": 471,
+      "accuracy_strict": 0.412,
+      "macro_f1_strict": 0.5365,
+      "accuracy_covered": 0.7788,
+      "macro_f1_covered": 0.7762,
+      "per_class_strict": {
+        "neg": {
+          "tp": 177,
+          "fp": 51,
+          "fn": 323,
+          "precision": 0.7763,
+          "recall": 0.354,
+          "f1": 0.4863
+        },
+        "pos": {
+          "tp": 235,
+          "fp": 66,
+          "fn": 265,
+          "precision": 0.7807,
+          "recall": 0.47,
+          "f1": 0.5868
+        }
+      },
+      "confusion_strict": {
+        "gold_pos→pos": 235,
+        "gold_pos→neg": 51,
+        "gold_pos→none": 214,
+        "gold_neg→neg": 177,
+        "gold_neg→pos": 66,
+        "gold_neg→none": 257
+      },
+      "mean_abs_score": 1.176,
+      "description": "전체 규칙, 규칙 토크나이저"
+    },
+    "V3_flip_damp": {
+      "n": 1000,
+      "coverage": 0.727,
+      "undecided": 273,
+      "accuracy_strict": 0.563,
+      "macro_f1_strict": 0.6508,
+      "accuracy_covered": 0.7744,
+      "macro_f1_covered": 0.7734,
+      "per_class_strict": {
+        "neg": {
+          "tp": 257,
+          "fp": 66,
+          "fn": 243,
+          "precision": 0.7957,
+          "recall": 0.514,
+          "f1": 0.6245
+        },
+        "pos": {
+          "tp": 306,
+          "fp": 98,
+          "fn": 194,
+          "precision": 0.7574,
+          "recall": 0.612,
+          "f1": 0.677
+        }
+      },
+      "confusion_strict": {
+        "gold_pos→pos": 306,
+        "gold_pos→neg": 66,
+        "gold_pos→none": 128,
+        "gold_neg→neg": 257,
+        "gold_neg→pos": 98,
+        "gold_neg→none": 145
+      },
+      "mean_abs_score": 1.7052,
+      "description": "전체 규칙, 감쇠 반전 ×(−0.5)"
+    },
+    "V4_no_multiword": {
+      "n": 1000,
+      "coverage": 0.725,
+      "undecided": 275,
+      "accuracy_strict": 0.559,
+      "macro_f1_strict": 0.647,
+      "accuracy_covered": 0.771,
+      "macro_f1_covered": 0.7701,
+      "per_class_strict": {
+        "neg": {
+          "tp": 256,
+          "fp": 66,
+          "fn": 244,
+          "precision": 0.795,
+          "recall": 0.512,
+          "f1": 0.6229
+        },
+        "pos": {
+          "tp": 303,
+          "fp": 100,
+          "fn": 197,
+          "precision": 0.7519,
+          "recall": 0.606,
+          "f1": 0.6711
+        }
+      },
+      "confusion_strict": {
+        "gold_pos→pos": 303,
+        "gold_pos→neg": 66,
+        "gold_pos→none": 131,
+        "gold_neg→neg": 256,
+        "gold_neg→pos": 100,
+        "gold_neg→none": 144
+      },
+      "mean_abs_score": 1.741,
+      "description": "전체 규칙, KNU 다어절 매칭 끔"
+    },
+    "V5_rule_tok_knu_only": {
+      "n": 1000,
+      "coverage": 0.472,
+      "undecided": 528,
+      "accuracy_strict": 0.351,
+      "macro_f1_strict": 0.4761,
+      "accuracy_covered": 0.7436,
+      "macro_f1_covered": 0.7425,
+      "per_class_strict": {
+        "neg": {
+          "tp": 160,
+          "fp": 57,
+          "fn": 340,
+          "precision": 0.7373,
+          "recall": 0.32,
+          "f1": 0.4463
+        },
+        "pos": {
+          "tp": 191,
+          "fp": 64,
+          "fn": 309,
+          "precision": 0.749,
+          "recall": 0.382,
+          "f1": 0.506
+        }
+      },
+      "confusion_strict": {
+        "gold_pos→pos": 191,
+        "gold_pos→neg": 57,
+        "gold_pos→none": 252,
+        "gold_neg→neg": 160,
+        "gold_neg→pos": 64,
+        "gold_neg→none": 276
+      },
+      "mean_abs_score": 1.0312,
+      "description": "전체 규칙, 규칙 토크나이저 + KNU만"
+    }
+  },
+  "dev_full": {
+    "n": 300,
+    "coverage": 0.7,
+    "undecided": 90,
+    "accuracy_strict": 0.5133,
+    "macro_f1_strict": 0.602,
+    "accuracy_covered": 0.7333,
+    "macro_f1_covered": 0.7313,
+    "per_class_strict": {
+      "neg": {
+        "tp": 68,
+        "fp": 18,
+        "fn": 82,
+        "precision": 0.7907,
+        "recall": 0.4533,
+        "f1": 0.5763
+      },
+      "pos": {
+        "tp": 86,
+        "fp": 38,
+        "fn": 64,
+        "precision": 0.6935,
+        "recall": 0.5733,
+        "f1": 0.6277
+      }
+    },
+    "confusion_strict": {
+      "gold_pos→pos": 86,
+      "gold_pos→neg": 18,
+      "gold_pos→none": 46,
+      "gold_neg→neg": 68,
+      "gold_neg→pos": 38,
+      "gold_neg→none": 44
+    },
+    "mean_abs_score": 1.775
+  },
+  "okt_misaligned": 0,
+  "okt_calls": 1298
+}

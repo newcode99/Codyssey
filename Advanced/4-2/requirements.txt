@@ -1,0 +1,21 @@
+# 4-2 규칙 기반 정보 추출 + 감성 분석 — 실행 환경 (Python 3.10 이상)
+# 검증: Python 3.12.12 (주 개발 환경) / Python 3.10.19 (호환성 검증, 2026-12-26 테스트 72개 통과)
+# numpy·scipy·scikit-learn·matplotlib 최신판은 Python 3.10을 지원하지 않아 버전별로 고정 버전을 나눔
+
+# 형태소 분석 (KoNLPy Okt — JDK 필요, README §2 참조)
+konlpy==0.6.0
+jpype1==1.8.1
+lxml==6.2.1
+numpy==2.5.5; python_version >= "3.11"
+numpy==2.2.6; python_version < "3.11"
+
+# 통계 기준선 (TF-IDF + 로지스틱 회귀) 및 그래프
+scikit-learn==1.10.0; python_version >= "3.11"
+scikit-learn==1.7.2; python_version < "3.11"
+scipy==1.18.1; python_version >= "3.11"
+scipy==1.15.3; python_version < "3.11"
+matplotlib==3.11.2; python_version >= "3.11"
+matplotlib==3.10.9; python_version < "3.11"
+
+# 테스트
+pytest==9.2.0

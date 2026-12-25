@@ -1,0 +1,297 @@
+{
+  "testset": {
+    "sentences": 70,
+    "positive": 58,
+    "hard_negative": 12
+  },
+  "per_type": {
+    "email": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.8571,
+      "f1": 0.9231
+    },
+    "phone": {
+      "tp": 14,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9333,
+      "f1": 0.9655
+    },
+    "date": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889
+    },
+    "amount": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9286,
+      "f1": 0.963
+    },
+    "url": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9231,
+      "f1": 0.96
+    }
+  },
+  "micro": {
+    "tp": 63,
+    "fp": 0,
+    "fn": 8,
+    "precision": 1.0,
+    "recall": 0.8873,
+    "f1": 0.9403
+  },
+  "per_variant": {
+    "amount:comma_won": {
+      "gold": 3,
+      "hit": 3,
+      "recall": 1.0
+    },
+    "amount:korean_unit": {
+      "gold": 4,
+      "hit": 4,
+      "recall": 1.0
+    },
+    "amount:mixed_unit": {
+      "gold": 4,
+      "hit": 4,
+      "recall": 1.0
+    },
+    "amount:out_of_scope_korean_numeral": {
+      "gold": 1,
+      "hit": 0,
+      "recall": 0.0
+    },
+    "amount:plain_won": {
+      "gold": 1,
+      "hit": 1,
+      "recall": 1.0
+    },
+    "amount:usd_cents": {
+      "gold": 1,
+      "hit": 1,
+      "recall": 1.0
+    },
+    "amount:usd_korean": {
+      "gold": 1,
+      "hit": 1,
+      "recall": 1.0
+    },
+    "amount:usd_sign": {
+      "gold": 2,
+      "hit": 2,
+      "recall": 1.0
+    },
+    "amount:won_sign": {
+      "gold": 1,
+      "hit": 1,
+      "recall": 1.0
+    },
+    "date:dot": {
+      "gold": 3,
+      "hit": 3,
+      "recall": 1.0
+    },
+    "date:hyphen": {
+      "gold": 5,
+      "hit": 5,
+      "recall": 1.0
+    },
+    "date:korean_ymd": {
+      "gold": 3,
+      "hit": 3,
+      "recall": 1.0
+    },
+    "date:no_zero_pad": {
+      "gold": 3,
+      "hit": 3,
+      "recall": 1.0
+    },
+    "date:out_of_scope_no_year": {
+      "gold": 1,
+      "hit": 0,
+      "recall": 0.0
+    },
+    "date:out_of_scope_spaced_dot": {
+      "gold": 1,
+      "hit": 0,
+      "recall": 0.0
+    },
+    "date:out_of_scope_two_digit_year": {
+      "gold": 1,
+      "hit": 0,
+      "recall": 0.0
+    },
+    "date:slash": {
+      "gold": 3,
+      "hit": 3,
+      "recall": 1.0
+    },
+    "email:basic": {
+      "gold": 5,
+      "hit": 5,
+      "recall": 1.0
+    },
+    "email:dotted_local": {
+      "gold": 4,
+      "hit": 4,
+      "recall": 1.0
+    },
+    "email:josa_attached": {
+      "gold": 4,
+      "hit": 4,
+      "recall": 1.0
+    },
+    "email:multi_subdomain": {
+      "gold": 4,
+      "hit": 4,
+      "recall": 1.0
+    },
+    "email:out_of_scope_idn": {
+      "gold": 1,
+      "hit": 0,
+      "recall": 0.0
+    },
+    "email:out_of_scope_spaced": {
+      "gold": 1,
+      "hit": 0,
+      "recall": 0.0
+    },
+    "email:plus_tag": {
+      "gold": 1,
+      "hit": 1,
+      "recall": 1.0
+    },
+    "phone:area_3digit": {
+      "gold": 3,
+      "hit": 3,
+      "recall": 1.0
+    },
+    "phone:dot_or_space": {
+      "gold": 3,
+      "hit": 3,
+      "recall": 1.0
+    },
+    "phone:intl_82": {
+      "gold": 2,
+      "hit": 2,
+      "recall": 1.0
+    },
+    "phone:mobile_hyphen": {
+      "gold": 2,
+      "hit": 2,
+      "recall": 1.0
+    },
+    "phone:no_separator": {
+      "gold": 1,
+      "hit": 1,
+      "recall": 1.0
+    },
+    "phone:out_of_scope_mixed_separator": {
+      "gold": 1,
+      "hit": 0,
+      "recall": 0.0
+    },
+    "phone:paren_area": {
+      "gold": 1,
+      "hit": 1,
+      "recall": 1.0
+    },
+    "phone:representative": {
+      "gold": 2,
+      "hit": 2,
+      "recall": 1.0
+    },
+    "phone:seoul_02": {
+      "gold": 1,
+      "hit": 1,
+      "recall": 1.0
+    },
+    "url:angle_bracket": {
+      "gold": 1,
+      "hit": 1,
+      "recall": 1.0
+    },
+    "url:http_port": {
+      "gold": 1,
+      "hit": 1,
+      "recall": 1.0
+    },
+    "url:https_path_query": {
+      "gold": 7,
+      "hit": 7,
+      "recall": 1.0
+    },
+    "url:out_of_scope_no_scheme_no_www": {
+      "gold": 1,
+      "hit": 0,
+      "recall": 0.0
+    },
+    "url:trailing_punct": {
+      "gold": 4,
+      "hit": 4,
+      "recall": 1.0
+    },
+    "url:www_no_scheme": {
+      "gold": 1,
+      "hit": 1,
+      "recall": 1.0
+    }
+  },
+  "variants_fully_handled": {
+    "amount": [
+      "comma_won",
+      "korean_unit",
+      "mixed_unit",
+      "plain_won",
+      "usd_cents",
+      "usd_korean",
+      "usd_sign",
+      "won_sign"
+    ],
+    "date": [
+      "dot",
+      "hyphen",
+      "korean_ymd",
+      "no_zero_pad",
+      "slash"
+    ],
+    "email": [
+      "basic",
+      "dotted_local",
+      "josa_attached",
+      "multi_subdomain",
+      "plus_tag"
+    ],
+    "phone": [
+      "area_3digit",
+      "dot_or_space",
+      "intl_82",
+      "mobile_hyphen",
+      "no_separator",
+      "paren_area",
+      "representative",
+      "seoul_02"
+    ],
+    "url": [
+      "angle_bracket",
+      "http_port",
+      "https_path_query",
+      "trailing_punct",
+      "www_no_scheme"
+    ]
+  }
+}

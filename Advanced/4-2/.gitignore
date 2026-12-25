@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# 원본 데이터: scripts/fetch_data.py로 내려받음 (KNU 사전은 라이선스 표기 없어 재배포하지 않음)
+data/raw/
+results/tmp/
+results/run_log.txt
+# 로컬 보관용 학습 문서
+artifact/

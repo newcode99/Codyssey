@@ -1,0 +1,20 @@
+token	pos	df	pos_ratio	negbound_ratio	negbound_flag	knu_polarity
+높다	Adjective	252	0.205	0.028		1
+슬프다	Adjective	243	0.865	0.029		-2
+눈물	Noun	211	0.878	0.014		-1
+기대하다	Adjective	184	0.263	0.065		1
+울다	Verb	129	0.771	0.008		-2
+아프다	Adjective	120	0.869	0.042		-2
+소름	Noun	85	0.816	0.000		-2
+적당하다	Adjective	70	0.278	0.000		1
+성하다	Adjective	64	0.091	0.000		1
+죽음	Noun	52	0.722	0.000		-1
+흘리다	Verb	51	0.792	0.098		-1
+환상	Noun	47	0.755	0.021		-2
+슬픔	Noun	43	0.844	0.070		-2
+아쉬움	Noun	42	0.705	0.000		-1
+소름끼치다	Verb	42	0.750	0.024		-1
+아픔	Noun	36	0.895	0.028		-2
+비극	Noun	33	0.800	0.030		-2
+무겁다	Adjective	33	0.886	0.242		-1
+짠하다	Adjective	32	0.882	0.031		-2

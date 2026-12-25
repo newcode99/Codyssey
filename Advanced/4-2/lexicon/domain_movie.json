@@ -1,0 +1,600 @@
+{
+  "name": "domain_movie",
+  "description": "NSMC 영화 리뷰 도메인 특화 감성 사전 (KNU 보강용: 신규 추가 + 극성 덮어쓰기)",
+  "source_experiment": "E-02",
+  "source_meta": {
+    "seed": 42,
+    "sample_size": 30000,
+    "base_pos_ratio": 0.5,
+    "min_df": 30,
+    "pos_cut": 0.8,
+    "neg_cut": 0.2,
+    "negbound_cut": 0.3,
+    "conflict_rule": "KNU>0 & ratio<=0.30 또는 KNU<0 & ratio>=0.70",
+    "new_candidates": 112,
+    "knu_conflicts": 19,
+    "source": "data/raw/ratings_train.txt (sha256 e03b7d14…)"
+  },
+  "scoring_rule": {
+    "add": "≥0.85:+2, ≥0.80:+1, ≤0.10:−2, ≤0.20:−1",
+    "override": "≥0.85:+2, ≥0.70:+1"
+  },
+  "counts": {
+    "add": 43,
+    "override": 10,
+    "total": 53,
+    "candidates_reviewed": 131,
+    "excluded": 78,
+    "unreviewed": 0
+  },
+  "excluded": {
+    "토큰화 부산물": [
+      "재다",
+      "허다",
+      "점도",
+      "반개",
+      "주기도",
+      "쓰래",
+      "개연",
+      "성하다",
+      "건가",
+      "개도",
+      "성도",
+      "이하",
+      "비추다"
+    ],
+    "기능어·담화 표지 (그 자체로 평가어 아님)": [
+      "다시",
+      "무슨",
+      "차라리",
+      "도대체",
+      "아무리",
+      "대체",
+      "그나마",
+      "그만",
+      "혹시",
+      "통해",
+      "이제야",
+      "우연히",
+      "글쎄",
+      "한참",
+      "단연",
+      "오래",
+      "간만",
+      "그럭저럭",
+      "그다지"
+    ],
+    "평가 대상·내용 명사 (감성어 아님)": [
+      "마음",
+      "가슴",
+      "수준",
+      "더빙",
+      "의도",
+      "예고편",
+      "제작비",
+      "광고",
+      "홍보",
+      "포장",
+      "손발",
+      "기세",
+      "막판",
+      "어머니",
+      "눈빛",
+      "본방",
+      "추억",
+      "필요없다",
+      "생각나다",
+      "흐르다",
+      "영원하다",
+      "살아가다",
+      "바라보다",
+      "화이팅",
+      "ㅠㅠㅠ",
+      "굳다",
+      "뭐임",
+      "질질",
+      "지르다",
+      "접다",
+      "졸다",
+      "왠만하다",
+      "도저히"
+    ],
+    "부정 결합 (부정 구문 때문에 비율이 치우침)": [
+      "잊다",
+      "어이",
+      "잊혀지다",
+      "용도",
+      "질리"
+    ],
+    "문맥 의존 충돌 (덮어쓰기 부적절)": [
+      "높다",
+      "기대하다",
+      "적당하다",
+      "죽음",
+      "환상",
+      "아쉬움",
+      "비극",
+      "무겁다"
+    ]
+  },
+  "unreviewed": [],
+  "entries": [
+    {
+      "word": "재밌다",
+      "polarity": 1,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Adjective",
+      "df": 1908,
+      "pos_ratio": 0.845
+    },
+    {
+      "word": "명작",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 395,
+      "pos_ratio": 0.866
+    },
+    {
+      "word": "여운",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 217,
+      "pos_ratio": 0.95
+    },
+    {
+      "word": "잔잔하다",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Adjective",
+      "df": 170,
+      "pos_ratio": 0.86
+    },
+    {
+      "word": "깊다",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Adjective",
+      "df": 160,
+      "pos_ratio": 0.883
+    },
+    {
+      "word": "최고다",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 136,
+      "pos_ratio": 0.942
+    },
+    {
+      "word": "수작",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 133,
+      "pos_ratio": 0.919
+    },
+    {
+      "word": "걸작",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 80,
+      "pos_ratio": 0.878
+    },
+    {
+      "word": "만점",
+      "polarity": 1,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 88,
+      "pos_ratio": 0.811
+    },
+    {
+      "word": "흥미진진",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 47,
+      "pos_ratio": 0.898
+    },
+    {
+      "word": "빠져들다",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Verb",
+      "df": 52,
+      "pos_ratio": 0.963
+    },
+    {
+      "word": "감명",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 34,
+      "pos_ratio": 0.944
+    },
+    {
+      "word": "명품",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 33,
+      "pos_ratio": 0.857
+    },
+    {
+      "word": "대작",
+      "polarity": 1,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 39,
+      "pos_ratio": 0.829
+    },
+    {
+      "word": "아련하다",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Adjective",
+      "df": 30,
+      "pos_ratio": 0.938
+    },
+    {
+      "word": "쩔다",
+      "polarity": 1,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Verb",
+      "df": 52,
+      "pos_ratio": 0.815
+    },
+    {
+      "word": "굿굿",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 32,
+      "pos_ratio": 0.971
+    },
+    {
+      "word": "쵝오",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 30,
+      "pos_ratio": 0.906
+    },
+    {
+      "word": "소장",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 34,
+      "pos_ratio": 0.917
+    },
+    {
+      "word": "울리다",
+      "polarity": 2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Verb",
+      "df": 44,
+      "pos_ratio": 0.891
+    },
+    {
+      "word": "눈물나다",
+      "polarity": 1,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Verb",
+      "df": 32,
+      "pos_ratio": 0.824
+    },
+    {
+      "word": "쓰레기",
+      "polarity": -2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 644,
+      "pos_ratio": 0.067
+    },
+    {
+      "word": "별로",
+      "polarity": -1,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 436,
+      "pos_ratio": 0.107
+    },
+    {
+      "word": "막장",
+      "polarity": -1,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 137,
+      "pos_ratio": 0.151
+    },
+    {
+      "word": "지루함",
+      "polarity": -1,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 118,
+      "pos_ratio": 0.142
+    },
+    {
+      "word": "진부하다",
+      "polarity": -1,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Adjective",
+      "df": 96,
+      "pos_ratio": 0.143
+    },
+    {
+      "word": "졸작",
+      "polarity": -2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 96,
+      "pos_ratio": 0.082
+    },
+    {
+      "word": "삼류",
+      "polarity": -2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 82,
+      "pos_ratio": 0.083
+    },
+    {
+      "word": "오글거리다",
+      "polarity": -2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Verb",
+      "df": 61,
+      "pos_ratio": 0.095
+    },
+    {
+      "word": "엉망",
+      "polarity": -2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 58,
+      "pos_ratio": 0.083
+    },
+    {
+      "word": "유치",
+      "polarity": -1,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 53,
+      "pos_ratio": 0.109
+    },
+    {
+      "word": "망작",
+      "polarity": -2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 41,
+      "pos_ratio": 0.023
+    },
+    {
+      "word": "거지같다",
+      "polarity": -2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Adjective",
+      "df": 43,
+      "pos_ratio": 0.067
+    },
+    {
+      "word": "드럽다",
+      "polarity": -2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Adjective",
+      "df": 39,
+      "pos_ratio": 0.049
+    },
+    {
+      "word": "산만하다",
+      "polarity": -2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Adjective",
+      "df": 37,
+      "pos_ratio": 0.051
+    },
+    {
+      "word": "개판",
+      "polarity": -2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 36,
+      "pos_ratio": 0.079
+    },
+    {
+      "word": "개뿔",
+      "polarity": -2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 32,
+      "pos_ratio": 0.029
+    },
+    {
+      "word": "표절",
+      "polarity": -1,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 31,
+      "pos_ratio": 0.152
+    },
+    {
+      "word": "알바",
+      "polarity": -2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 143,
+      "pos_ratio": 0.09
+    },
+    {
+      "word": "황당하다",
+      "polarity": -1,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Adjective",
+      "df": 53,
+      "pos_ratio": 0.2
+    },
+    {
+      "word": "졸리다",
+      "polarity": -2,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Verb",
+      "df": 33,
+      "pos_ratio": 0.086
+    },
+    {
+      "word": "그닥",
+      "polarity": -1,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 44,
+      "pos_ratio": 0.13
+    },
+    {
+      "word": "전형",
+      "polarity": -1,
+      "action": "add",
+      "knu_polarity": null,
+      "pos": "Noun",
+      "df": 71,
+      "pos_ratio": 0.137
+    },
+    {
+      "word": "슬프다",
+      "polarity": 2,
+      "action": "override",
+      "knu_polarity": -2,
+      "pos": "Adjective",
+      "df": 243,
+      "pos_ratio": 0.865
+    },
+    {
+      "word": "눈물",
+      "polarity": 2,
+      "action": "override",
+      "knu_polarity": -1,
+      "pos": "Noun",
+      "df": 211,
+      "pos_ratio": 0.878
+    },
+    {
+      "word": "울다",
+      "polarity": 1,
+      "action": "override",
+      "knu_polarity": -2,
+      "pos": "Verb",
+      "df": 129,
+      "pos_ratio": 0.771
+    },
+    {
+      "word": "아프다",
+      "polarity": 2,
+      "action": "override",
+      "knu_polarity": -2,
+      "pos": "Adjective",
+      "df": 120,
+      "pos_ratio": 0.869
+    },
+    {
+      "word": "소름",
+      "polarity": 1,
+      "action": "override",
+      "knu_polarity": -2,
+      "pos": "Noun",
+      "df": 85,
+      "pos_ratio": 0.816
+    },
+    {
+      "word": "흘리다",
+      "polarity": 1,
+      "action": "override",
+      "knu_polarity": -1,
+      "pos": "Verb",
+      "df": 51,
+      "pos_ratio": 0.792
+    },
+    {
+      "word": "슬픔",
+      "polarity": 1,
+      "action": "override",
+      "knu_polarity": -2,
+      "pos": "Noun",
+      "df": 43,
+      "pos_ratio": 0.844
+    },
+    {
+      "word": "아픔",
+      "polarity": 2,
+      "action": "override",
+      "knu_polarity": -2,
+      "pos": "Noun",
+      "df": 36,
+      "pos_ratio": 0.895
+    },
+    {
+      "word": "짠하다",
+      "polarity": 2,
+      "action": "override",
+      "knu_polarity": -2,
+      "pos": "Adjective",
+      "df": 32,
+      "pos_ratio": 0.882
+    },
+    {
+      "word": "소름끼치다",
+      "polarity": 1,
+      "action": "override",
+      "knu_polarity": -1,
+      "pos": "Verb",
+      "df": 42,
+      "pos_ratio": 0.75
+    }
+  ]
+}

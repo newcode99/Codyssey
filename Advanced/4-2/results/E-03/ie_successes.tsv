@@ -1,0 +1,64 @@
+id	type	value	variants	text
+ie-001	email	"""kim.minsu@gmail.com"""	"[""dotted_local"", ""josa_attached""]"	환불 문의드립니다. 답변은 kim.minsu@gmail.com으로 부탁드려요.
+ie-002	email	"""support@shop.co.kr"""	"[""basic""]"	주문 취소 요청합니다. 연락처 이메일: support@shop.co.kr
+ie-003	email	"""cs+exchange@mail.store.kr"""	"[""plus_tag"", ""multi_subdomain""]"	교환 신청서는 cs+exchange@mail.store.kr 로 보내라고 안내받았습니다.
+ie-004	email	"""lee_jiyoung99@naver.com"""	"[""basic""]"	제 메일 주소는 Lee_Jiyoung99@Naver.com 입니다. 영수증 재발송 부탁드려요.
+ie-005	email	"""delivery@logistics.example.co.kr"""	"[""multi_subdomain"", ""josa_attached""]"	배송 문의는 delivery@logistics.example.co.kr에 남겼는데 답이 없네요.
+ie-006	email	"""park-sj@company.io"""	"[""basic"", ""dotted_local""]"	회신 주소: park-sj@company.io, 참조: team.lead@company.io
+ie-006	email	"""team.lead@company.io"""	"[""basic"", ""dotted_local""]"	회신 주소: park-sj@company.io, 참조: team.lead@company.io
+ie-007	email	"""help@brand.com"""	"[""basic""]"	고객센터(help@brand.com)로 문의했지만 처리가 안 됐습니다.
+ie-008	email	"""billing@pay.service.com"""	"[""multi_subdomain"", ""josa_attached""]"	결제 오류 건으로 billing@pay.service.com과 통화하고 싶습니다
+ie-009	email	"""user123@hanmail.net"""	"[""josa_attached""]"	제 아이디는 user123인데 메일은 user123@hanmail.net이에요.
+ie-012	phone	"""010-2345-6789"""	"[""mobile_hyphen""]"	연락은 010-2345-6789로 주세요.
+ie-013	phone	"""02-312-4567"""	"[""seoul_02""]"	매장 번호 02-312-4567 로 전화했는데 안 받아요.
+ie-014	phone	"""031-8765-4321"""	"[""area_3digit""]"	지점 연락처는 031-8765-4321 입니다.
+ie-015	phone	"""010-9876-5432"""	"[""no_separator""]"	휴대폰 01098765432로 문자 부탁드립니다.
+ie-016	phone	"""051-123-4567"""	"[""dot_or_space""]"	사무실 051.123.4567, 휴대폰 010 5555 1234
+ie-016	phone	"""010-5555-1234"""	"[""dot_or_space""]"	사무실 051.123.4567, 휴대폰 010 5555 1234
+ie-017	phone	"""010-3333-4444"""	"[""intl_82""]"	해외 거주 중이라 +82-10-3333-4444 로 연락 주세요.
+ie-018	phone	"""1588-1234"""	"[""representative""]"	대표번호 1588-1234에 30분째 대기 중입니다.
+ie-019	phone	"""02-765-4321"""	"[""paren_area""]"	(02)765-4321 번호로 회신 바랍니다.
+ie-020	phone	"""064-725-1234"""	"[""area_3digit""]"	집 전화는 064-725-1234, 회사는 070-4321-8765예요.
+ie-020	phone	"""070-4321-8765"""	"[""area_3digit""]"	집 전화는 064-725-1234, 회사는 070-4321-8765예요.
+ie-022	phone	"""02-123-4567"""	"[""intl_82"", ""dot_or_space""]"	+82 2 123 4567 로 국제전화 드렸습니다
+ie-023	date	"""2024-03-15"""	"[""korean_ymd""]"	2024년 3월 15일에 주문했는데 아직 안 왔어요.
+ie-024	date	"""2024-04-02"""	"[""slash""]"	결제일은 2024/04/02 입니다.
+ie-025	date	"""2024-05-20"""	"[""hyphen""]"	반품 접수일: 2024-05-20
+ie-026	date	"""2024-06-01"""	"[""dot""]"	예약일 2024.06.01로 변경 가능할까요?
+ie-027	date	"""2024-07-09"""	"[""hyphen"", ""no_zero_pad""]"	2024-7-9에 받은 상품이 불량입니다.
+ie-028	date	"""2023-12-31"""	"[""korean_ymd""]"	2023년12월31일 결제분 영수증 요청드립니다.
+ie-029	date	"""2024-01-05"""	"[""dot"", ""no_zero_pad""]"	배송 예정일이 2024.1.5라고 했는데 2024.1.12가 됐네요.
+ie-029	date	"""2024-01-12"""	"[""dot"", ""no_zero_pad""]"	배송 예정일이 2024.1.5라고 했는데 2024.1.12가 됐네요.
+ie-034	date	"""2024-12-31"""	"[""slash"", ""hyphen""]"	환불 기한은 2024/12/31, 교환 기한은 2025-01-15입니다.
+ie-034	date	"""2025-01-15"""	"[""slash"", ""hyphen""]"	환불 기한은 2024/12/31, 교환 기한은 2025-01-15입니다.
+ie-035	amount	"{""currency"": ""KRW"", ""value"": 39800}"	"[""comma_won""]"	상품 가격 39,800원이 두 번 결제됐습니다.
+ie-036	amount	"{""currency"": ""KRW"", ""value"": 350000000}"	"[""korean_unit"", ""mixed_unit""]"	계약금 3억 5천만원 관련해서 문의드립니다.
+ie-037	amount	"{""currency"": ""KRW"", ""value"": 3000}"	"[""korean_unit""]"	배송비 3천원을 추가로 냈어요.
+ie-038	amount	"{""currency"": ""KRW"", ""value"": 12000000}"	"[""mixed_unit"", ""comma_won""]"	할부로 1,200만 원 결제했습니다.
+ie-039	amount	"{""currency"": ""KRW"", ""value"": 45000}"	"[""won_sign""]"	환불 금액 ₩45,000 확인 부탁드립니다.
+ie-040	amount	"{""currency"": ""USD"", ""value"": 59}"	"[""usd_sign""]"	해외 직구 $59 상품인데 관세가 붙었어요.
+ie-041	amount	"{""currency"": ""USD"", ""fraction"": ""99"", ""value"": 1299}"	"[""usd_cents""]"	결제 금액이 $1,299.99로 찍혔습니다.
+ie-042	amount	"{""currency"": ""USD"", ""value"": 120}"	"[""usd_korean""]"	환불은 120달러만 됐어요.
+ie-043	amount	"{""currency"": ""KRW"", ""value"": 55000}"	"[""mixed_unit"", ""korean_unit""]"	5만5천원 중 5천원만 돌려받았습니다.
+ie-043	amount	"{""currency"": ""KRW"", ""value"": 5000}"	"[""mixed_unit"", ""korean_unit""]"	5만5천원 중 5천원만 돌려받았습니다.
+ie-044	amount	"{""currency"": ""KRW"", ""value"": 15000}"	"[""plain_won""]"	15000원짜리 쿠폰이 적용 안 됐어요.
+ie-046	url	"""https://shop.example.com/orders?id=20240315"""	"[""https_path_query""]"	주문 내역은 https://shop.example.com/orders?id=20240315 에서 확인했어요.
+ie-047	url	"""http://event.brand.kr:8080/promo"""	"[""http_port""]"	이벤트 페이지 http://event.brand.kr:8080/promo 접속이 안 됩니다.
+ie-048	url	"""www.store.co.kr/notice"""	"[""www_no_scheme""]"	공지는 www.store.co.kr/notice 에 있다고 하네요.
+ie-049	url	"""https://help.service.com/faq#refund"""	"[""angle_bracket""]"	안내 링크: <https://help.service.com/faq#refund>
+ie-050	url	"""https://returns.shop.kr/apply"""	"[""trailing_punct""]"	반품 신청은 https://returns.shop.kr/apply. 여기서 하라고 했어요.
+ie-051	url	"""https://bit.ly/3xYz9Ab"""	"[""trailing_punct""]"	(자세한 내용: https://bit.ly/3xYz9Ab)
+ie-052	url	"""https://pay.example.com/Receipt/ABC123"""	"[""https_path_query""]"	영수증은 https://Pay.Example.COM/Receipt/ABC123 에서 받았습니다
+ie-053	url	"""https://shop.kr/event?c=help@shop.kr"""	"[""https_path_query""]"	https://shop.kr/event?c=help@shop.kr 링크에 메일이 들어 있네요
+ie-054	url	"""https://shop.kr/2024-03-15/sale"""	"[""https_path_query""]"	https://shop.kr/2024-03-15/sale 페이지 가격이 달라요
+ie-056	url	"""https://m.app.co.kr/dl?ref=sms&code=A1"""	"[""https_path_query"", ""trailing_punct""]"	앱 링크 https://m.app.co.kr/dl?ref=sms&code=A1, 웹 링크 http://app.co.kr
+ie-056	url	"""http://app.co.kr"""	"[""https_path_query"", ""trailing_punct""]"	앱 링크 https://m.app.co.kr/dl?ref=sms&code=A1, 웹 링크 http://app.co.kr
+ie-057	date	"""2024-03-15"""	"[""hyphen""]"	환불 문의: 2024-03-15 결제 39,000원, 연락처 010-7777-8888, 메일 a.b@c.co.kr
+ie-057	amount	"{""currency"": ""KRW"", ""value"": 39000}"	"[""comma_won""]"	환불 문의: 2024-03-15 결제 39,000원, 연락처 010-7777-8888, 메일 a.b@c.co.kr
+ie-057	phone	"""010-7777-8888"""	"[""mobile_hyphen""]"	환불 문의: 2024-03-15 결제 39,000원, 연락처 010-7777-8888, 메일 a.b@c.co.kr
+ie-057	email	"""a.b@c.co.kr"""	"[""dotted_local""]"	환불 문의: 2024-03-15 결제 39,000원, 연락처 010-7777-8888, 메일 a.b@c.co.kr
+ie-058	url	"""https://shop.kr/o/123"""	"[""https_path_query""]"	주문 https://shop.kr/o/123 (2024년 4월 1일, $25) 관련 문의는 1644-0000
+ie-058	date	"""2024-04-01"""	"[""korean_ymd""]"	주문 https://shop.kr/o/123 (2024년 4월 1일, $25) 관련 문의는 1644-0000
+ie-058	amount	"{""currency"": ""USD"", ""value"": 25}"	"[""usd_sign""]"	주문 https://shop.kr/o/123 (2024년 4월 1일, $25) 관련 문의는 1644-0000
+ie-058	phone	"""1644-0000"""	"[""representative""]"	주문 https://shop.kr/o/123 (2024년 4월 1일, $25) 관련 문의는 1644-0000
+ie-059	email	"""user@www.example.com"""	"[""multi_subdomain""]"	메일 user@www.example.com 맞나요? 반송됐어요.
