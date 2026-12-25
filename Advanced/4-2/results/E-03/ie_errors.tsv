@@ -1,0 +1,9 @@
+id	kind	error	type	value	variants	text
+ie-010	positive	FN	email	"""cs@shop.com"""	"[""out_of_scope_spaced""]"	이메일을 cs @ shop.com 처럼 띄어 써 드렸는데 확인 가능할까요?
+ie-011	positive	FN	email	"""고객센터@회사.한국"""	"[""out_of_scope_idn""]"	문의 메일은 고객센터@회사.한국 으로 보내 주세요.
+ie-021	positive	FN	phone	"""010-1234-5678"""	"[""out_of_scope_mixed_separator""]"	번호를 010-1234 5678로 남겼는데 맞나요?
+ie-031	positive	FN	date	"""--03-15"""	"[""out_of_scope_no_year""]"	3월 15일까지 환불해 주세요.
+ie-032	positive	FN	date	"""2024-03-15"""	"[""out_of_scope_two_digit_year""]"	24.03.15 주문 건입니다.
+ie-033	positive	FN	date	"""2024-08-20"""	"[""out_of_scope_spaced_dot""]"	방문 예정일은 2024. 8. 20. 입니다.
+ie-045	positive	FN	amount	"{""currency"": ""KRW"", ""value"": 30000}"	"[""out_of_scope_korean_numeral""]"	환불액이 삼만 원이라고 들었어요.
+ie-055	positive	FN	url	"""shop.kr/event"""	"[""out_of_scope_no_scheme_no_www""]"	쇼핑몰 주소 shop.kr/event 로 들어가 보세요

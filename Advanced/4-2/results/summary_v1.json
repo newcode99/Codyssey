@@ -1,0 +1,247 @@
+{
+  "E-03": {
+    "micro": {
+      "tp": 63,
+      "fp": 0,
+      "fn": 8,
+      "precision": 1.0,
+      "recall": 0.8873,
+      "f1": 0.9403
+    },
+    "per_type": {
+      "email": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.8571,
+        "f1": 0.9231
+      },
+      "phone": {
+        "tp": 14,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9333,
+        "f1": 0.9655
+      },
+      "date": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8889
+      },
+      "amount": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9286,
+        "f1": 0.963
+      },
+      "url": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9231,
+        "f1": 0.96
+      }
+    }
+  },
+  "E-04": {
+    "A0_lexicon_only": {
+      "coverage": 0.72,
+      "accuracy_strict": 0.554,
+      "macro_f1_strict": 0.6438,
+      "accuracy_covered": 0.7694,
+      "macro_f1_covered": 0.7691,
+      "mean_abs_score": 1.641
+    },
+    "A1_+negation": {
+      "coverage": 0.686,
+      "accuracy_strict": 0.524,
+      "macro_f1_strict": 0.6183,
+      "accuracy_covered": 0.7638,
+      "macro_f1_covered": 0.7609,
+      "mean_abs_score": 1.572
+    },
+    "A2_+intensifier": {
+      "coverage": 0.73,
+      "accuracy_strict": 0.562,
+      "macro_f1_strict": 0.6491,
+      "accuracy_covered": 0.7699,
+      "macro_f1_covered": 0.7693,
+      "mean_abs_score": 1.7435
+    },
+    "A3_+neg+int": {
+      "coverage": 0.694,
+      "accuracy_strict": 0.531,
+      "macro_f1_strict": 0.6236,
+      "accuracy_covered": 0.7651,
+      "macro_f1_covered": 0.7622,
+      "mean_abs_score": 1.6655
+    },
+    "A4_full": {
+      "coverage": 0.694,
+      "accuracy_strict": 0.531,
+      "macro_f1_strict": 0.6236,
+      "accuracy_covered": 0.7651,
+      "macro_f1_covered": 0.7622,
+      "mean_abs_score": 1.6655
+    },
+    "V1_knu_only": {
+      "coverage": 0.628,
+      "accuracy_strict": 0.441,
+      "macro_f1_strict": 0.5406,
+      "accuracy_covered": 0.7022,
+      "macro_f1_covered": 0.7009,
+      "mean_abs_score": 1.4292
+    },
+    "V2_rule_tokenizer": {
+      "coverage": 0.515,
+      "accuracy_strict": 0.404,
+      "macro_f1_strict": 0.5294,
+      "accuracy_covered": 0.7845,
+      "macro_f1_covered": 0.7801,
+      "mean_abs_score": 1.155
+    },
+    "V3_flip_damp": {
+      "coverage": 0.696,
+      "accuracy_strict": 0.536,
+      "macro_f1_strict": 0.6283,
+      "accuracy_covered": 0.7701,
+      "macro_f1_covered": 0.7669,
+      "mean_abs_score": 1.6398
+    },
+    "V4_no_multiword": {
+      "coverage": 0.694,
+      "accuracy_strict": 0.533,
+      "macro_f1_strict": 0.6257,
+      "accuracy_covered": 0.768,
+      "macro_f1_covered": 0.7649,
+      "mean_abs_score": 1.67
+    },
+    "V5_rule_tok_knu_only": {
+      "coverage": 0.456,
+      "accuracy_strict": 0.343,
+      "macro_f1_strict": 0.4693,
+      "accuracy_covered": 0.7522,
+      "macro_f1_covered": 0.7495,
+      "mean_abs_score": 1.0032
+    }
+  },
+  "E-05": {
+    "negation (A0→A1)": {
+      "sentences_score_changed": 173,
+      "sentences_label_changed": 102,
+      "fixed (오답→정답)": 27,
+      "broken (정답→오답)": 57,
+      "mixed_polarity_subset": {
+        "n": 241,
+        "acc_before": 0.4979,
+        "acc_after": 0.4938
+      },
+      "undecided": {
+        "before": 280,
+        "after": 314
+      },
+      "mean_abs_score_on_touched": {
+        "before": 2.2023,
+        "after": 1.8035
+      }
+    },
+    "intensifier (A1→A3)": {
+      "sentences_score_changed": 154,
+      "sentences_label_changed": 13,
+      "fixed (오답→정답)": 7,
+      "broken (정답→오답)": 0,
+      "mixed_polarity_subset": {
+        "n": 205,
+        "acc_before": 0.4927,
+        "acc_after": 0.5268
+      },
+      "undecided": {
+        "before": 314,
+        "after": 306
+      },
+      "mean_abs_score_on_touched": {
+        "before": 2.6494,
+        "after": 3.2565
+      }
+    },
+    "intensifier_alone (A0→A2)": {
+      "sentences_score_changed": 163,
+      "sentences_label_changed": 15,
+      "fixed (오답→정답)": 9,
+      "broken (정답→오답)": 1,
+      "mixed_polarity_subset": {
+        "n": 241,
+        "acc_before": 0.4979,
+        "acc_after": 0.5311
+      },
+      "undecided": {
+        "before": 280,
+        "after": 270
+      },
+      "mean_abs_score_on_touched": {
+        "before": 2.4847,
+        "after": 3.1135
+      }
+    },
+    "double_negation (A3→A4)": {
+      "sentences_score_changed": 0,
+      "sentences_label_changed": 0,
+      "fixed (오답→정답)": 0,
+      "broken (정답→오답)": 0,
+      "mixed_polarity_subset": {
+        "n": 203,
+        "acc_before": 0.5271,
+        "acc_after": 0.5271
+      },
+      "undecided": {
+        "before": 306,
+        "after": 306
+      },
+      "mean_abs_score_on_touched": {
+        "before": null,
+        "after": null
+      }
+    },
+    "domain_lexicon (V1→A4)": {
+      "sentences_score_changed": 209,
+      "sentences_label_changed": 120,
+      "fixed (오답→정답)": 96,
+      "broken (정답→오답)": 6,
+      "mixed_polarity_subset": {
+        "n": 175,
+        "acc_before": 0.48,
+        "acc_after": 0.5371
+      },
+      "undecided": {
+        "before": 372,
+        "after": 306
+      },
+      "mean_abs_score_on_touched": {
+        "before": 1.4258,
+        "after": 2.5562
+      }
+    }
+  },
+  "E-06": {
+    "tfidf_1000": {
+      "accuracy_strict": 0.766,
+      "macro_f1_strict": 0.7658,
+      "coverage": 1.0
+    },
+    "rule_A4": {
+      "accuracy_strict": 0.531,
+      "macro_f1_strict": 0.6236,
+      "coverage": 0.694,
+      "accuracy_covered": 0.7651
+    }
+  },
+  "elapsed_sec": 49.0
+}

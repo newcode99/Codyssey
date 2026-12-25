@@ -1,0 +1,78 @@
+{
+  "train_size": 1000,
+  "train_seed": 2026,
+  "features": "char_wb 1-3gram TF-IDF (sublinear_tf)",
+  "model": "LogisticRegression(max_iter=2000, random_state=0)",
+  "report": {
+    "n": 1000,
+    "coverage": 1.0,
+    "undecided": 0,
+    "accuracy_strict": 0.766,
+    "macro_f1_strict": 0.7658,
+    "accuracy_covered": 0.766,
+    "macro_f1_covered": 0.7658,
+    "per_class_strict": {
+      "neg": {
+        "tp": 399,
+        "fp": 133,
+        "fn": 101,
+        "precision": 0.75,
+        "recall": 0.798,
+        "f1": 0.7733
+      },
+      "pos": {
+        "tp": 367,
+        "fp": 101,
+        "fn": 133,
+        "precision": 0.7842,
+        "recall": 0.734,
+        "f1": 0.7583
+      }
+    },
+    "confusion_strict": {
+      "gold_pos→pos": 367,
+      "gold_pos→neg": 133,
+      "gold_pos→none": 0,
+      "gold_neg→neg": 399,
+      "gold_neg→pos": 101,
+      "gold_neg→none": 0
+    }
+  },
+  "rule_A4_same_test": {
+    "n": 1000,
+    "coverage": 0.725,
+    "undecided": 275,
+    "accuracy_strict": 0.557,
+    "macro_f1_strict": 0.6448,
+    "accuracy_covered": 0.7683,
+    "macro_f1_covered": 0.7675,
+    "per_class_strict": {
+      "neg": {
+        "tp": 257,
+        "fp": 68,
+        "fn": 243,
+        "precision": 0.7908,
+        "recall": 0.514,
+        "f1": 0.623
+      },
+      "pos": {
+        "tp": 300,
+        "fp": 100,
+        "fn": 200,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6667
+      }
+    },
+    "confusion_strict": {
+      "gold_pos→pos": 300,
+      "gold_pos→neg": 68,
+      "gold_pos→none": 132,
+      "gold_neg→neg": 257,
+      "gold_neg→pos": 100,
+      "gold_neg→none": 143
+    },
+    "mean_abs_score": 1.7365,
+    "description": "+ 부정어 + 강조어 + 이중부정 (전체)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "sample_size": 30000,
+  "base_pos_ratio": 0.5,
+  "min_df": 30,
+  "pos_cut": 0.8,
+  "neg_cut": 0.2,
+  "negbound_cut": 0.3,
+  "conflict_rule": "KNU>0 & ratio<=0.30 또는 KNU<0 & ratio>=0.70",
+  "new_candidates": 112,
+  "knu_conflicts": 19,
+  "source": "data/raw/ratings_train.txt (sha256 e03b7d14…)"
+}
